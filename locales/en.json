@@ -1,0 +1,52 @@
+{
+  "pageTitle": "Our superheroes",
+  "languageLabel": "Language:",
+  "modal": {
+    "title": "Choose your language / Оберіть мову",
+    "subtitle": "Select the language to view the superhero catalog. Your choice will be remembered for future visits. / Оберіть мову для перегляду каталогу супергероїв. Ваш вибір буде збережено."
+  },
+  "header": {
+    "hometown": "Hometown",
+    "formed": "Formed"
+  },
+  "hero": {
+    "secretIdentity": "Secret identity",
+    "age": "Age",
+    "superpowers": "Superpowers"
+  },
+  "status": {
+    "loading": "Loading superheroes...",
+    "error": "Failed to load superhero data. Please check your internet connection and reload the page."
+  },
+  "data": {
+    "squadName": {
+      "Super Hero Squad": "Super Hero Squad"
+    },
+    "homeTown": {
+      "Metro City": "Metro City"
+    },
+    "names": {
+      "Molecule Man": "Molecule Man",
+      "Madame Uppercut": "Madame Uppercut",
+      "Eternal Flame": "Eternal Flame"
+    },
+    "identities": {
+      "Dan Jukes": "Dan Jukes",
+      "Jane Wilson": "Jane Wilson",
+      "Unknown": "Unknown"
+    },
+    "powers": {
+      "Radiation resistance": "Radiation resistance",
+      "Turning tiny": "Turning tiny",
+      "Radiation blast": "Radiation blast",
+      "Million tonne punch": "Million tonne punch",
+      "Damage resistance": "Damage resistance",
+      "Superhuman reflexes": "Superhuman reflexes",
+      "Immortality": "Immortality",
+      "Heat Immunity": "Heat Immunity",
+      "Inferno": "Inferno",
+      "Teleportation": "Teleportation",
+      "Interdimensional travel": "Interdimensional travel"
+    }
+  }
+}

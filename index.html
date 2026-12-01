@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our superheroes</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Faster+One&family=Russo+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/i18next@21.6.16/dist/umd/i18next.min.js"></script>
+  </head>
+
+  <body>
+    <div id="language-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-content">
+        <h2 id="modal-title">Оберіть мову / Choose your language</h2>
+        <p id="modal-subtitle">
+          Оберіть мову для перегляду каталогу супергероїв. Ваш вибір буде збережено.<br>
+          Select the language to view the superhero catalog. Your choice will be remembered.
+        </p>
+        <div class="modal-actions">
+          <button type="button" class="lang-btn" data-lang="uk">Українська</button>
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="catalog-container" class="hidden">
+      <div class="language-bar">
+        <label for="language-selector" id="language-label">Language:</label>
+        <select id="language-selector">
+          <option value="en">English</option>
+          <option value="uk">Українська</option>
+        </select>
+      </div>
+
+      <header></header>
+
+      <section></section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

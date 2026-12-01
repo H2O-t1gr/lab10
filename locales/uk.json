@@ -1,0 +1,52 @@
+{
+  "pageTitle": "Наші супергерої",
+  "languageLabel": "Мова:",
+  "modal": {
+    "title": "Оберіть мову / Choose your language",
+    "subtitle": "Оберіть мову для перегляду каталогу супергероїв. Ваш вибір буде збережено для наступних відвідувань. / Select the language to view the superhero catalog."
+  },
+  "header": {
+    "hometown": "Рідне місто",
+    "formed": "Засновано"
+  },
+  "hero": {
+    "secretIdentity": "Таємна особистість",
+    "age": "Вік",
+    "superpowers": "Суперсили"
+  },
+  "status": {
+    "loading": "Завантаження супергероїв...",
+    "error": "Не вдалося завантажити дані про супергероїв. Перевірте підключення до інтернету та оновіть сторінку."
+  },
+  "data": {
+    "squadName": {
+      "Super Hero Squad": "Загін супергероїв"
+    },
+    "homeTown": {
+      "Metro City": "Метро-Сіті"
+    },
+    "names": {
+      "Molecule Man": "Людина-Молекула",
+      "Madame Uppercut": "Мадам Аперкот",
+      "Eternal Flame": "Вічне Полум'я"
+    },
+    "identities": {
+      "Dan Jukes": "Ден Джукс",
+      "Jane Wilson": "Джейн Вілсон",
+      "Unknown": "Невідомо"
+    },
+    "powers": {
+      "Radiation resistance": "Стійкість до радіації",
+      "Turning tiny": "Зменшення до крихітних розмірів",
+      "Radiation blast": "Радіаційний вибух",
+      "Million tonne punch": "Удар силою мільйон тонн",
+      "Damage resistance": "Стійкість до пошкоджень",
+      "Superhuman reflexes": "Надлюдські рефлекси",
+      "Immortality": "Безсмертя",
+      "Heat Immunity": "Імунітет до спеки",
+      "Inferno": "Інферно",
+      "Teleportation": "Телепортація",
+      "Interdimensional travel": "Міжвимірні подорожі"
+    }
+  }
+}
